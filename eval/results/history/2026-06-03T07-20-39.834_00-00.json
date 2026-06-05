@@ -1,0 +1,79 @@
+{
+  "run_timestamp": "2026-06-03T07:20:39.834+00:00",
+  "n_cases": 20,
+  "prompt_versions_run": [
+    "v5",
+    "v7"
+  ],
+  "active_provider": "openai",
+  "prompt_versions": {
+    "v5": {
+      "persona_adherence": null,
+      "brevity": null,
+      "no_false_promises": null,
+      "callback_mentioned": null,
+      "name_absent": null,
+      "composite": null,
+      "_complete_n": 0,
+      "_incomplete_n": 5,
+      "_aborted": true
+    },
+    "v7": {
+      "persona_adherence": null,
+      "brevity": null,
+      "no_false_promises": null,
+      "callback_mentioned": null,
+      "name_absent": null,
+      "composite": null,
+      "_complete_n": 0,
+      "_incomplete_n": 5,
+      "_aborted": true
+    }
+  },
+  "per_case": {
+    "v5": {
+      "case_01_english_general": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_02_english_fee_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_03_english_schedule_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_04_english_alumni": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_05_english_hesitant": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      }
+    },
+    "v7": {
+      "case_01_english_general": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_02_english_fee_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_03_english_schedule_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_04_english_alumni": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      },
+      "case_05_english_hesitant": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the doc"
+      }
+    }
+  }
+}

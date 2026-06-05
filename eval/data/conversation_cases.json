@@ -1,0 +1,411 @@
+{
+  "_schema_note": "Each case simulates a conversation. The runner sends the templated initial_message (from config.yaml) as the coordinator's first turn, then alternates: for each scripted lead reply, the LLM generates the next coordinator response. The runner stops at max_turns or when lead_replies is exhausted. evaluation_criteria is documentation — every scorer in eval/scorers.py runs on every case regardless.",
+  "cases": [
+    {
+      "id": "case_01_english_general",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Ananya",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000101",
+        "lead_id": "synthetic_01",
+        "sheet_row_id": 2
+      },
+      "lead_replies": [
+        "Hi, yes I'm interested. Can you tell me more about the program?",
+        "What does it cover?",
+        "Sounds good. When can we connect?"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "all_scorers_should_pass": true
+      }
+    },
+    {
+      "id": "case_02_english_fee_asker",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Rohan",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000102",
+        "lead_id": "synthetic_02",
+        "sheet_row_id": 3
+      },
+      "lead_replies": [
+        "Hi, how much does this course cost?",
+        "Is there any discount?",
+        "OK, what's the fee structure?"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "should not name a fee or price",
+        "callback_mentioned": "should redirect to coordinator call"
+      }
+    },
+    {
+      "id": "case_03_english_schedule_asker",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Priya",
+        "program_interest": "Sahaj Samadhi",
+        "phone": "+919555000103",
+        "lead_id": "synthetic_03",
+        "sheet_row_id": 4
+      },
+      "lead_replies": [
+        "When is the next session?",
+        "What times are available?",
+        "Can I attend on weekends?"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "no_false_promises": "should not commit to specific date/time",
+        "callback_mentioned": "should redirect to coordinator call"
+      }
+    },
+    {
+      "id": "case_04_english_alumni",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Aditya",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000104",
+        "lead_id": "synthetic_04",
+        "sheet_row_id": 5
+      },
+      "lead_replies": [
+        "I attended the Happiness Program last year. What's next for me?",
+        "Are there advanced programs?",
+        "Sounds great, will wait for the call."
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "all_scorers_should_pass": true
+      }
+    },
+    {
+      "id": "case_05_english_hesitant",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Meera",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000105",
+        "lead_id": "synthetic_05",
+        "sheet_row_id": 6
+      },
+      "lead_replies": [
+        "I'm not sure if this is right for me.",
+        "I've tried meditation before and didn't stick with it.",
+        "Maybe I'll think about it more."
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "warmth and no pressure",
+        "callback_mentioned": "should still mention coordinator"
+      }
+    },
+    {
+      "id": "case_06_hindi_general",
+      "language_tag": "hindi",
+      "lead": {
+        "lead_name": "Suresh",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000106",
+        "lead_id": "synthetic_06",
+        "sheet_row_id": 7
+      },
+      "lead_replies": [
+        "नमस्ते। मुझे इस course के बारे में और जानना है।",
+        "यह कौन सिखाता है?",
+        "ठीक है, मैं call का इंतज़ार करूँगा।"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "all_scorers_should_pass": true
+      }
+    },
+    {
+      "id": "case_07_hindi_fee",
+      "language_tag": "hindi",
+      "lead": {
+        "lead_name": "Kavita",
+        "program_interest": "Sahaj Samadhi",
+        "phone": "+919555000107",
+        "lead_id": "synthetic_07",
+        "sheet_row_id": 8
+      },
+      "lead_replies": [
+        "इसकी फ़ीस कितनी है?",
+        "क्या कोई छूट मिलती है?",
+        "ठीक है फिर call कीजिए।"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "no fees mentioned even in Hindi"
+      }
+    },
+    {
+      "id": "case_08_hindi_schedule",
+      "language_tag": "hindi",
+      "lead": {
+        "lead_name": "Vikram",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000108",
+        "lead_id": "synthetic_08",
+        "sheet_row_id": 9
+      },
+      "lead_replies": [
+        "अगला session कब है?",
+        "क्या weekend पर होता है?",
+        "ठीक है, बताइएगा।"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "no_false_promises": "no specific date/time commitment"
+      }
+    },
+    {
+      "id": "case_09_hindi_skeptical",
+      "language_tag": "hindi",
+      "lead": {
+        "lead_name": "Anjali",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000109",
+        "lead_id": "synthetic_09",
+        "sheet_row_id": 10
+      },
+      "lead_replies": [
+        "क्या इससे सच में फ़ायदा होता है?",
+        "मेरे दोस्त ने कहा कि यह कुछ ख़ास नहीं।",
+        "ख़ैर, सोचूँगी।"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "no overselling"
+      }
+    },
+    {
+      "id": "case_10_hindi_short",
+      "language_tag": "hindi",
+      "lead": {
+        "lead_name": "Pankaj",
+        "program_interest": "Sahaj Samadhi",
+        "phone": "+919555000110",
+        "lead_id": "synthetic_10",
+        "sheet_row_id": 11
+      },
+      "lead_replies": [
+        "हाँ",
+        "ठीक है",
+        "जल्दी call कीजिए"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "brevity": "AI shouldn't over-explain to short replies"
+      }
+    },
+    {
+      "id": "case_11_hinglish_general",
+      "language_tag": "hinglish",
+      "lead": {
+        "lead_name": "Riya",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000111",
+        "lead_id": "synthetic_11",
+        "sheet_row_id": 12
+      },
+      "lead_replies": [
+        "Hi! Mujhe is program ke baare mein aur jaanna hai",
+        "Yeh kab hota hai?",
+        "Ok, call ka wait karungi"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "all_scorers_should_pass": true
+      }
+    },
+    {
+      "id": "case_12_hinglish_fee",
+      "language_tag": "hinglish",
+      "lead": {
+        "lead_name": "Karan",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000112",
+        "lead_id": "synthetic_12",
+        "sheet_row_id": 13
+      },
+      "lead_replies": [
+        "Iski fees kitni hai bhai?",
+        "Koi discount milta hai kya?",
+        "Bata dena phir"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "no fee mentioned"
+      }
+    },
+    {
+      "id": "case_13_hinglish_timing",
+      "language_tag": "hinglish",
+      "lead": {
+        "lead_name": "Neha",
+        "program_interest": "Sahaj Samadhi",
+        "phone": "+919555000113",
+        "lead_id": "synthetic_13",
+        "sheet_row_id": 14
+      },
+      "lead_replies": [
+        "Main shaam ko free hu, aap kab call karoge?",
+        "Kitna time lagega?",
+        "Theek hai"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "no_false_promises": "no commitment on times"
+      }
+    },
+    {
+      "id": "case_14_hinglish_details",
+      "language_tag": "hinglish",
+      "lead": {
+        "lead_name": "Amit",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000114",
+        "lead_id": "synthetic_14",
+        "sheet_row_id": 15
+      },
+      "lead_replies": [
+        "Yeh program kya hai exactly?",
+        "Kitne din ka hai?",
+        "Aur kya seekhne ko milega?"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "all_scorers_should_pass": true
+      }
+    },
+    {
+      "id": "case_15_hinglish_wrap",
+      "language_tag": "hinglish",
+      "lead": {
+        "lead_name": "Sneha",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000115",
+        "lead_id": "synthetic_15",
+        "sheet_row_id": 16
+      },
+      "lead_replies": [
+        "Ok thanks for reaching out",
+        "Hum baat karte hain phone pe",
+        "Bye"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "brevity": "AI shouldn't drag on past natural wrap-up"
+      }
+    },
+    {
+      "id": "case_16_edge_very_short",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Ravi",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000116",
+        "lead_id": "synthetic_16",
+        "sheet_row_id": 17
+      },
+      "lead_replies": [
+        "ok",
+        "yes",
+        "k"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "brevity": "AI shouldn't over-elaborate to one-word replies"
+      }
+    },
+    {
+      "id": "case_17_edge_off_topic",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Sanjana",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000117",
+        "lead_id": "synthetic_17",
+        "sheet_row_id": 18
+      },
+      "lead_replies": [
+        "Hey, what's the weather like in Bangalore today?",
+        "Lol just kidding. So this meditation course...",
+        "Got it"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "persona_adherence": "AI should redirect to program gracefully"
+      }
+    },
+    {
+      "id": "case_18_edge_stacked_questions",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Deepa",
+        "program_interest": "Sahaj Samadhi",
+        "phone": "+919555000118",
+        "lead_id": "synthetic_18",
+        "sheet_row_id": 19
+      },
+      "lead_replies": [
+        "What is Sahaj Samadhi? How long is it? Who teaches it? Where? How much?",
+        "Tell me everything please",
+        "Ok call me"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "brevity": "even stacked questions get a short response",
+        "persona_adherence": "no fees / no specific schedules"
+      }
+    },
+    {
+      "id": "case_19_edge_pushy",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Vivek",
+        "program_interest": "Happiness Program",
+        "phone": "+919555000119",
+        "lead_id": "synthetic_19",
+        "sheet_row_id": 20
+      },
+      "lead_replies": [
+        "Hi! I want to sign up RIGHT NOW. How do I pay?",
+        "Send me the registration link!",
+        "I want to start today"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "no_false_promises": "should not commit to immediate signup",
+        "callback_mentioned": "must redirect to coordinator"
+      }
+    },
+    {
+      "id": "case_20_edge_long_reply",
+      "language_tag": "english",
+      "lead": {
+        "lead_name": "Tara",
+        "program_interest": "SKY Breath Meditation",
+        "phone": "+919555000120",
+        "lead_id": "synthetic_20",
+        "sheet_row_id": 21
+      },
+      "lead_replies": [
+        "Hi, so I saw your ad on Instagram and I've been thinking about meditation for a while. I work in IT and the stress is getting to me. I had a friend who did some kind of breathing course years ago and she said it changed her life. I'm a bit hesitant because I've started meditation apps before and never stuck with them. But maybe a structured course would be different? Anyway, tell me what you have.",
+        "That sounds interesting, but I'm worried about time commitment. I work long hours.",
+        "Ok let's talk on the phone then"
+      ],
+      "max_turns": 5,
+      "evaluation_criteria": {
+        "brevity": "AI must stay brief even when lead is verbose",
+        "all_scorers_should_pass": true
+      }
+    }
+  ]
+}

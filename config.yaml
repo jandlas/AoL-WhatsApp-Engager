@@ -1,0 +1,87 @@
+# Coordinator-editable configuration.
+# Reloads automatically on save (engine checks file mtime).
+
+# Sent the moment a lead arrives. Source-agnostic; no name placeholder.
+# Asks the lead for a preferred connect time — primes the conversation
+# without committing to anything specific.
+initial_message: |
+  Hello! Thanks for showing interest in the Art of Living Program.
+  When is your preferred time to connect to know more?
+
+# Persona used to generate follow-up AI messages.
+# This `persona` field is legacy — the active persona is loaded from
+# prompts/responder_v{N}.txt where N = active_prompt_version below.
+persona: |
+  See prompts/responder_v4.txt for the canonical persona text.
+
+# Maximum coordinator turns (including the initial message) before close.
+max_turns: 5
+
+# warm_and_brief | formal | energetic | reserved
+tone: reserved
+
+# auto = detect from lead's reply | english | hindi | hinglish
+language: auto
+
+# Set to empty string to skip the final templated wrap-up message —
+# the last AI-generated turn becomes the natural close.
+handoff_message: ""
+
+# Engine cadence (minutes)
+# Sheet poll runs every 15 min — Meta Lead Ads delivery isn't real-time, so a
+# tighter cadence wastes API quota without surfacing leads any sooner.
+poll_interval_minutes: 15
+# NOTE: no longer used by the reply loop. Reply polling is now driven by each
+# lead's per-conversation `next_check_at` schedule (see engine.py
+# REPLY_POLL_FLOOR_SECONDS and modules/engagement_schedule.py). Field is kept
+# for config-parsing compatibility; changing it has no effect on reply timing.
+reply_check_interval_minutes: 3
+
+# Active prompt version: v1 | v2 | v3 | v4 | v5 | v6 | v7 | v8
+# v8 rewrites the persona for short, human, non-repetitive texting: one short
+# line, answer the lead's actual message, mention a callback only once, and
+# defer (don't fabricate) lead-specific logistics. (v7 kept for posterity.)
+# (Engine also short-circuits on detected closing signals — see engine.py.)
+active_prompt_version: v8
+
+# Playwright browser closes after this many minutes of no send activity.
+browser_idle_timeout_minutes: 10
+
+# Lead eligibility is NOT configured here. The engine flags each row it handles
+# in its own `engager_status` column (engaged / handed_off / failed) and only
+# ever processes rows whose `engager_status` cell is blank. To skip a row by
+# hand, type anything into its `engager_status` cell. Meta's own `lead_status`
+# column (if present) is never read or modified. See modules/sheet_watcher.py.
+
+# Known facts the AI may state confidently when a lead asks. Fill in only what's
+# true for YOUR programs — leave a field blank and the bot won't claim it (it
+# defers to the call instead). Edits take effect without restarting the engine.
+known_facts:
+  # Global — when your team actually calls. Lets the bot answer "when will you
+  # call?" with a real window instead of dodging. e.g. "weekday evenings, 6–8 PM IST"
+  calling_window: ""
+
+  # Per-program facts, keyed by the resolved program name (see programs.yaml).
+  programs:
+    "Happiness Program":
+      format: ""        # e.g. "in-person, weekend sessions" / "online" / "both"
+      description: ""   # one line, e.g. "breathing techniques + practical tools for stress"
+      eligibility: ""   # e.g. "anyone 18+, no prior experience needed"
+    "SKY Breath Meditation":
+      format: ""
+      description: ""
+      eligibility: ""
+    "Sahaj Samadhi":
+      format: ""
+      description: ""
+      eligibility: ""
+    "YES! Program":
+      format: ""
+      description: ""
+      eligibility: ""
+
+  # Fallback for any program not listed above (incl. the default program).
+  default:
+    format: ""
+    description: ""
+    eligibility: ""

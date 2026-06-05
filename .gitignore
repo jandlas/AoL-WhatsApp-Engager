@@ -1,0 +1,43 @@
+# Secrets
+.env
+credentials/*.json
+.streamlit/secrets.toml
+
+# Internal continuity / session docs (kept local; not published)
+CLAUDE.md
+stepwise_action_plan.md
+SESSION-LOG-*.md
+
+# Runtime state and event logs
+conversation_state.json
+events.jsonl
+events.jsonl.*
+archive/conversations/*.jsonl
+.housekeeper_last_run
+
+# Eval — failures.jsonl is per-run; eval/results/history/ stays committed for trend
+eval/results/failures.jsonl
+eval/results/conversations.jsonl
+eval/results/*.local.md
+
+# WhatsApp Web session profile
+.aol-coordinator-chrome/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

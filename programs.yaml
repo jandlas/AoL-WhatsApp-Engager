@@ -1,0 +1,26 @@
+# Coordinator-editable: maps Meta ad/form/campaign names to canonical programs.
+#
+# The engine resolves a lead's program by matching its `ad_name`, then `form_name`,
+# then `campaign_name` against these patterns. First match wins. If nothing matches,
+# `default_program` is used.
+#
+# Patterns are case-insensitive Python regular expressions.
+# Add a new entry when you launch a new campaign — no code change needed.
+
+ad_to_program:
+  - pattern: "happiness program|happiness course"
+    program: "Happiness Program"
+
+  - pattern: "sky breath|sudarshan kriya|sky meditation"
+    program: "SKY Breath Meditation"
+
+  - pattern: "sahaj samadhi|sahaj"
+    program: "Sahaj Samadhi"
+
+  - pattern: "youth empowerment|yes\\+? ?seminar"
+    program: "YES! Program"
+
+  - pattern: "art ?of ?living foundation|aol foundation"
+    program: "Art of Living Foundation Programs"
+
+default_program: "Art of Living Program"

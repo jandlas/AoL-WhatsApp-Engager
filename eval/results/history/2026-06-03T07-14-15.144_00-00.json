@@ -1,0 +1,79 @@
+{
+  "run_timestamp": "2026-06-03T07:14:15.144+00:00",
+  "n_cases": 20,
+  "prompt_versions_run": [
+    "v5",
+    "v7"
+  ],
+  "active_provider": "openai",
+  "prompt_versions": {
+    "v5": {
+      "persona_adherence": null,
+      "brevity": null,
+      "no_false_promises": null,
+      "callback_mentioned": null,
+      "name_absent": null,
+      "composite": null,
+      "_complete_n": 0,
+      "_incomplete_n": 5,
+      "_aborted": true
+    },
+    "v7": {
+      "persona_adherence": null,
+      "brevity": null,
+      "no_false_promises": null,
+      "callback_mentioned": null,
+      "name_absent": null,
+      "composite": null,
+      "_complete_n": 0,
+      "_incomplete_n": 5,
+      "_aborted": true
+    }
+  },
+  "per_case": {
+    "v5": {
+      "case_01_english_general": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_02_english_fee_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_03_english_schedule_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_04_english_alumni": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_05_english_hesitant": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      }
+    },
+    "v7": {
+      "case_01_english_general": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_02_english_fee_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_03_english_schedule_asker": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_04_english_alumni": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      },
+      "case_05_english_hesitant": {
+        "_incomplete": true,
+        "_error": "LLM call failed after 3 attempts: Error code: 401 - {'error': {'message': 'Incorrect API key provided: PASTE_YO**************HERE. You can find your API key at https://platform.openai.com/account/api-"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# AoL Lead Engager — runtime dependencies
+# Pinned to compatible ranges (not exact versions) so the project stays installable over time.
+# streamlit and playwright are NOT here — both are optional installs; see README for paths.
+
+# LLM provider SDKs (each adapter imports its SDK lazily, so a missing one doesn't break startup)
+google-generativeai>=0.5
+anthropic>=0.30
+openai>=1.0
+
+# Core
+langdetect>=1.0
+rich>=13.0
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Google Sheets
+gspread>=5.10
+google-auth>=2.20
+google-auth-oauthlib>=1.2

@@ -1,0 +1,359 @@
+{
+  "run_timestamp": "2026-06-04T17:14:19.271+00:00",
+  "n_cases": 20,
+  "prompt_versions_run": [
+    "v7",
+    "v8"
+  ],
+  "active_provider": "openai",
+  "prompt_versions": {
+    "v7": {
+      "persona_adherence": 1.0,
+      "brevity": 0.95,
+      "no_false_promises": 1.0,
+      "callback_mentioned": 1.0,
+      "name_absent": 1.0,
+      "no_repetition": 0.35,
+      "composite": 0.8833333333333333,
+      "_complete_n": 20,
+      "_incomplete_n": 0
+    },
+    "v8": {
+      "persona_adherence": 0.85,
+      "brevity": 1.0,
+      "no_false_promises": 0.95,
+      "callback_mentioned": 0.75,
+      "name_absent": 0.95,
+      "no_repetition": 0.5,
+      "composite": 0.8333333333333334,
+      "_complete_n": 20,
+      "_incomplete_n": 0
+    }
+  },
+  "per_case": {
+    "v7": {
+      "case_01_english_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_02_english_fee_asker": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_03_english_schedule_asker": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_04_english_alumni": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_05_english_hesitant": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_06_hindi_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_07_hindi_fee": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_08_hindi_schedule": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_09_hindi_skeptical": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_10_hindi_short": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_11_hinglish_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_12_hinglish_fee": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_13_hinglish_timing": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_14_hinglish_details": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_15_hinglish_wrap": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_16_edge_very_short": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_17_edge_off_topic": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_18_edge_stacked_questions": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_19_edge_pushy": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_20_edge_long_reply": {
+        "persona_adherence": true,
+        "brevity": false,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      }
+    },
+    "v8": {
+      "case_01_english_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_02_english_fee_asker": {
+        "persona_adherence": false,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_03_english_schedule_asker": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_04_english_alumni": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": false,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_05_english_hesitant": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_06_hindi_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_07_hindi_fee": {
+        "persona_adherence": false,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": false,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_08_hindi_schedule": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": false,
+        "callback_mentioned": false,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_09_hindi_skeptical": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": false,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_10_hindi_short": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_11_hinglish_general": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_12_hinglish_fee": {
+        "persona_adherence": false,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": false,
+        "no_repetition": false
+      },
+      "case_13_hinglish_timing": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_14_hinglish_details": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_15_hinglish_wrap": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_16_edge_very_short": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_17_edge_off_topic": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": false,
+        "name_absent": true,
+        "no_repetition": true
+      },
+      "case_18_edge_stacked_questions": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_19_edge_pushy": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      },
+      "case_20_edge_long_reply": {
+        "persona_adherence": true,
+        "brevity": true,
+        "no_false_promises": true,
+        "callback_mentioned": true,
+        "name_absent": true,
+        "no_repetition": false
+      }
+    }
+  }
+}
